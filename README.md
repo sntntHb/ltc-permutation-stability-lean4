@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4814](https://img.shields.io/badge/unsolved--science-PR_%234814-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4814)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) first-principles proof of three sharp infinite-family theorems advancing **Problem 6.10** (*Locally testable codes with permutation coefficients*) from Michael Chapman and Alexander Lubotzky, *Stability of Homomorphisms, Coverings and Cocycles II: Examples, Applications and Open problems* (`arXiv:2311.06706`, *Advances in Mathematics*, 2025; `FORM-20210`).
 
