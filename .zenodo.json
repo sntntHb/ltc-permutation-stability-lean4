@@ -1,0 +1,23 @@
+{
+  "title": "Locally Testable Codes with Permutation Coefficients (Chapman–Lubotzky Problem 6.10) in Lean 4",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) first-principles proof of three sharp infinite-family theorems advancing Problem 6.10 (Locally testable codes with permutation coefficients) from Michael Chapman and Alexander Lubotzky, Stability of Homomorphisms, Coverings and Cocycles II: Examples, Applications and Open problems (arXiv:2311.06706, Advances in Mathematics, 2025; FORM-20210).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2311.06706",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
